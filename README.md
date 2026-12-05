@@ -1,5 +1,9 @@
 # Astral Survey — Charting the Vela Reach
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/woodpicker112/astral-survey/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/woodpicker112/astral-survey/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 A complete, original space exploration game for the make.fun bounty
 "Make the best space exploration game". It runs in a desktop browser from
 static files, with no network request, played with keyboard and mouse.
@@ -37,3 +41,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Screenshots are staged scenes of the real game (`?shot=start|play|discovery|end`,
 seed 7), taken in a headless browser; see `shots.json`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ezxz8p86&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
